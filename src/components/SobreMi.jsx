@@ -17,17 +17,17 @@ function SobreMi({ perfil, titulo }) {
       <ul className="contact-card contacto" aria-label="Datos de contacto">
         <li>
           <Icono>
+            <rect x="3" y="5" width="18" height="14" rx="2" fill="none" stroke="currentColor" strokeWidth="1.8" />
+            <path d="m4 7 8 6 8-6" fill="none" stroke="currentColor" strokeWidth="1.8" strokeLinejoin="round" />
+          </Icono>
+          <a href={`mailto:${email}`}>gonzalezperez.barbara@gmail.com</a>
+        </li>
+        <li>
+          <Icono>
             <path d="M7 3h10a2 2 0 0 1 2 2v14a2 2 0 0 1-2 2H7a2 2 0 0 1-2-2V5a2 2 0 0 1 2-2Z" fill="none" stroke="currentColor" strokeWidth="1.8" />
             <path d="M10 6h4M11 18h2" fill="none" stroke="currentColor" strokeWidth="1.8" strokeLinecap="round" />
           </Icono>
           <a href={`tel:${telefono.replace(/\s/g, "")}`}>{telefono}</a>
-        </li>
-        <li>
-          <Icono>
-            <rect x="3" y="5" width="18" height="14" rx="2" fill="none" stroke="currentColor" strokeWidth="1.8" />
-            <path d="m4 7 8 6 8-6" fill="none" stroke="currentColor" strokeWidth="1.8" strokeLinejoin="round" />
-          </Icono>
-          <a href={`mailto:${email}`}>Email</a>
         </li>
         <li>
           <Icono>
