@@ -713,6 +713,7 @@ body {
 }
 
 .proyecto h3 { margin-top: 0.65rem; color: #0a0a0a; font-size: 0.9rem; }
+.proyecto__descripcion { margin-top: 0.25rem; color: #404040; font-size: 0.82rem; line-height: 1.45; }
 .proyecto__enlace { display: inline-block; margin-top: 0.3rem; color: #404040; font-family: var(--font-mono); font-size: 0.72rem; }
 
 #perfil, #aptitudes, #experiencia, #educacion, #proyectos { scroll-margin-top: 13rem; }

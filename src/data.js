@@ -124,12 +124,19 @@ export const contenido = {
       proyectos: "_PROYECTOS_PERSONALES",
     },
     proyectos: {
-      descripcion: "A continuación podéis visitar los diferentes proyectos que he hecho mientras estaba estudiando.",
+      descripcion: "Proyectos personales",
       items: [
         {
           nombre: "Bressolium",
           imagen: bressoliumImagen,
+          descripcion: "PFG. Diseño, desarrollo y despliegue de un videojuego colaborativo",
           url: "https://github.com/Michelle-Sebi/Bressolium",
+        },
+        {
+          nombre: "CV personal",
+          imagen: "",
+          descripcion: "Web de muestra con mi Curriculum on-line",
+          url: "https://barbarabur.github.io/cv_web/",
         },
       ],
     },
@@ -253,14 +260,20 @@ export const contenido = {
       proyectos: "_PERSONAL_PROJECTS",
     },
     proyectos: {
-      descripcion: "Below you can visit the different projects I have made while studying.",
+      descripcion: "Personal student projects",
       items: [
         {
           nombre: "Bressolium",
           imagen: bressoliumImagen,
+          descripcion: "Final degree project: design, development and deployment of a collaborative video game.",
           url: "https://github.com/Michelle-Sebi/Bressolium",
         },
-       
+        {
+          nombre: "Personal CV",
+          imagen: "",
+          descripcion: "Showcase website for my online CV.",
+          url: "https://barbarabur.github.io/cv_web/",
+        },
       ],
     },
   },

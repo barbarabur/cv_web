@@ -21,6 +21,9 @@ function Proyectos({ proyectos, titulo }) {
               )}
             </a>
             <h3>{proyecto.nombre}</h3>
+            {proyecto.descripcion && (
+              <p className="proyecto__descripcion">{proyecto.descripcion}</p>
+            )}
             <a className="proyecto__enlace" href={proyecto.url} target="_blank" rel="noreferrer">
               Ver proyecto en GitHub
             </a>
