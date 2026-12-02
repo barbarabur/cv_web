@@ -11,6 +11,7 @@ export const perfil = {
     email: "gonzalezperez.barbara@gmail.com",
     linkedin: "https://www.linkedin.com/in/barbara-gonzalez-perez/",
     github: "https://github.com/barbarabur",
+    web: "https://barbarabur.github.io/cv_web/",
   },
 };
 
@@ -137,7 +138,7 @@ export const contenido = {
           nombre: "CV personal",
           imagen: imagencv,
           descripcion: "Web de muestra con mi Curriculum on-line",
-          url: "https://barbarabur.github.io/cv_web/",
+          url: "https://github.com/barbarabur/cv_web",
         },
       ],
     },
@@ -153,6 +154,7 @@ export const contenido = {
         email: "gonzalezperez.barbara@gmail.com",
         linkedin: "https://www.linkedin.com/in/barbara-gonzalez-perez/",
         github: "https://github.com/barbarabur",
+        web: "https://barbarabur.github.io/cv_web/",
       },
     },
     aptitudes: [
@@ -273,7 +275,7 @@ export const contenido = {
           nombre: "Personal CV",
           imagen: imagencv,
           descripcion: "Showcase website for my online CV.",
-          url: "https://barbarabur.github.io/cv_web/",
+          url: "https://github.com/barbarabur/cv_web",
         },
       ],
     },
