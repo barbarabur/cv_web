@@ -875,18 +875,57 @@ body {
 }
 
 @media print {
-  html, body, #root { background: #fff; }
-  body { padding: 0; }
-  .hoja { max-width: 100%; border: 0; box-shadow: none; padding: 0; }
+  @page {
+    size: A4 portrait;
+    margin: 4mm 6mm;
+  }
+
+  html, body, #root { background: #fff; height: auto; }
+  html { font-size: 10px; }
+  body { height: auto; padding: 0; font-size: 10px; line-height: 1.28; }
+  #root { display: block; width: 100%; max-width: none; height: auto; min-height: 0; margin: 0; }
+  .hoja { width: 100%; max-width: none; height: auto; min-height: 0; border: 0; box-shadow: none; padding: 0; margin: 0; background: #fff; }
   .encabezado-fijo { position: static; margin: 0; padding: 0; }
   .navegacion { display: none; }
-  .sobre-mi { padding: 1.15rem 0; }
-  .principal--cv { grid-template-columns: 235px 1fr; gap: 1.75rem; padding-top: 1.25rem; }
-  .barra-lateral { padding-right: 1.4rem; }
-  .contenido-cv { gap: 1.4rem; }
-  .timeline { gap: 1.1rem; }
-  .edu-list { gap: 0.65rem; }
-  .edu-item { padding: 0.55rem 0.75rem; }
+  .cabecera { padding-bottom: 0.8rem; }
+  .nombre { font-size: 25px; }
+  .titulo { margin-top: 0.35rem; padding: 0.15rem 0.5rem; font-size: 9px; }
+  .sobre-mi { grid-template-columns: 1.45fr 1fr; gap: 1rem; padding: 0.75rem 0; }
+  .seccion { margin-bottom: 0.4rem; font-size: 9px; }
+  .about-text { font-size: 9.4px; line-height: 1.28; }
+  .contact-card { gap: 0.27rem; margin-top: 1.1rem; padding: 0.35rem 0.5rem; }
+  .contacto li { gap: 0.35rem; font-size: 8.5px; }
+  .icono { width: 18px; height: 18px; flex-basis: 18px; padding: 3px; }
+  .principal--cv { grid-template-columns: 184px minmax(0, 1fr); gap: 0.95rem; padding-top: 0.65rem; }
+  .barra-lateral { gap: 0.55rem; padding-right: 0.7rem; }
+  .contenido-cv { gap: 0.65rem; }
+  .grupo-aptitudes { margin-bottom: 0.5rem; }
+  .sub-heading { margin-bottom: 0.3rem; padding-bottom: 0.15rem; font-size: 8.5px; }
+  .skill-cat-label { margin-bottom: 0.15rem; font-size: 7.5px; }
+  .lista-aptitudes, .categoria-aptitud { gap: 0.25rem; }
+  .tag-list { gap: 0.15rem; }
+  .tag { padding: 0.06rem 0.22rem; font-size: 7.4px; }
+  .clean-list { gap: 0.14rem; }
+  .clean-list li { padding-left: 0.58rem; font-size: 7.9px; line-height: 1.2; }
+  .lang-list { gap: 0.23rem; }
+  .lang-item { font-size: 8.2px; }
+  .lang-level { padding: 0.04rem 0.23rem; font-size: 7px; }
+  .info-note { padding: 0.3rem 0.4rem; font-size: 7.9px; }
+  .timeline { gap: 0.55rem; padding-left: 0.75rem; }
+  .job::before { left: calc(-0.8rem - 4.5px); top: 0.22rem; width: 6px; height: 6px; }
+  .job-header { gap: 0.45rem; margin-bottom: 0.12rem; }
+  .job-company { font-size: 9.5px; }
+  .job-location { font-size: 7.5px; }
+  .job-dates { margin-top: 0.1rem; padding: 0.03rem 0.2rem; font-size: 6.8px; }
+  .job-role { margin-bottom: 0.2rem; font-size: 7.8px; }
+  .job-bullets { gap: 0.1rem; }
+  .job-bullets li { padding-left: 0.68rem; font-size: 8.2px; line-height: 1.23; }
+  .edu-list { gap: 0.32rem; }
+  .edu-item { gap: 0.4rem; padding: 0.3rem 0.4rem; }
+  .edu-degree { margin-bottom: 0.1rem; font-size: 8.5px; line-height: 1.2; }
+  .edu-school { font-size: 8px; }
+  .edu-years { padding: 0.05rem 0.2rem; font-size: 6.8px; }
+  #proyectos { display: none !important; }
   .proyecto__imagen { color: #525252; }
 }
 
