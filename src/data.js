@@ -11,7 +11,6 @@ export const perfil = {
     email: "gonzalezperez.barbara@gmail.com",
     linkedin: "https://www.linkedin.com/in/barbara-gonzalez-perez/",
     github: "https://github.com/barbarabur",
-    web: "https://barbarabur.github.io/cv_web/",
   },
 };
 
@@ -154,7 +153,6 @@ export const contenido = {
         email: "gonzalezperez.barbara@gmail.com",
         linkedin: "https://www.linkedin.com/in/barbara-gonzalez-perez/",
         github: "https://github.com/barbarabur",
-        web: "https://barbarabur.github.io/cv_web/",
       },
     },
     aptitudes: [
