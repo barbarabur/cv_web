@@ -43,15 +43,7 @@ function SobreMi({ perfil, titulo }) {
           </Icono>
           <a href={github} target="_blank" rel="noreferrer">GitHub</a>
         </li>
-        <li>
-          <Icono>
-            <rect x="3" y="4" width="18" height="16" rx="1" fill="none" stroke="currentColor" strokeWidth="1.8" />
-            <path d="M3 8h18M6 6h.01M9 6h.01" fill="none" stroke="currentColor" strokeWidth="1.8" strokeLinecap="round" />
-            <circle cx="12" cy="14" r="3" fill="none" stroke="currentColor" strokeWidth="1.5" />
-            <path d="M9 14h6M12 11c1 1 1 5 0 6" fill="none" stroke="currentColor" strokeWidth="1.2" />
-          </Icono>
-          <a href={web} target="_blank" rel="noreferrer">CV on-line</a>
-        </li>
+       
       </ul>
     </section>
   );
