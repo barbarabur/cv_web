@@ -1,4 +1,5 @@
 import bressoliumImagen from "./assets/Presentación Bressolium.png";
+import imagencv from "./assets/imagencv.png";
 
 export const perfil = {
   nombre: "Bárbara González",
@@ -41,7 +42,7 @@ export const aptitudes = [
     titulo: "Idiomas",
     tipo: "idiomas",
     items: [
-      { nombre: "Inglés", nivel: "Intermedio alto" },
+      { nombre: "Inglés", nivel: "C2" },
       { nombre: "Español", nivel: "Nativo" },
       { nombre: "Valenciano", nivel: "B2" },
     ],
@@ -134,7 +135,7 @@ export const contenido = {
         },
         {
           nombre: "CV personal",
-          imagen: "",
+          imagen: imagencv,
           descripcion: "Web de muestra con mi Curriculum on-line",
           url: "https://barbarabur.github.io/cv_web/",
         },
@@ -182,7 +183,7 @@ export const contenido = {
         titulo: "Languages",
         tipo: "idiomas",
         items: [
-          { nombre: "English", nivel: "Upper-Intermediate" },
+          { nombre: "English", nivel: "C2" },
           { nombre: "Spanish", nivel: "Native" },
           { nombre: "Valencian", nivel: "B2" },
         ],
@@ -270,7 +271,7 @@ export const contenido = {
         },
         {
           nombre: "Personal CV",
-          imagen: "",
+          imagen: imagencv,
           descripcion: "Showcase website for my online CV.",
           url: "https://barbarabur.github.io/cv_web/",
         },
