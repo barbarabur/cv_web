@@ -1,8 +1,10 @@
+import bressoliumImagen from "./assets/Presentación Bressolium.png";
+
 export const perfil = {
   nombre: "Bárbara González",
-  titulo: "Desarrolladora Web",
+  titulo: "Desarrolladora Frontend (React · TypeScript)",
   sobreMi:
-    "Fotógrafa reconvertida en desarrolladora web, me apasiona conectar la parte técnica con el diseño visual. Vengo de trabajar en entornos dinámicos y creativos, donde me he encargado de flujos de trabajo digitales, gestión de proyectos, diseño conceptual y el trato directo con clientes. Me gusta buscar soluciones prácticas a los problemas y busco un equipo en el que aportar esta combinación de técnica y criterio estético.",
+    "Desarrolladora frontend centrada en React y TypeScript, con experiencia previa en fotografía, producción digital y gestión de proyectos. Más de 15 años trabajando en equipos de diseño, postproducción, desarrollo y con clientes me han enseñado a comunicarme con claridad, compartir responsabilidades y adaptarme rápidamente a nuevas herramientas, procesos y entornos, desde estudios creativos hasta equipos de software. Me importan las interfaces limpias, accesibles y cuidadas visualmente, y busco un equipo donde seguir creciendo mientras aporto mis habilidades técnicas, mi mirada para el diseño y mi forma colaborativa de trabajar.",
   contacto: {
     telefono: "676 338 354",
     email: "gonzalezperez.barbara@gmail.com",
@@ -13,68 +15,81 @@ export const perfil = {
 
 export const aptitudes = [
   {
-    titulo: "Habilidades Técnicas",
+    titulo: "Habilidades técnicas",
     items: [
-      "Lenguajes y tecnologías: JavaScript, TypeScript, Node.js, PHP, AWS, HTML, CSS",
-      "Frameworks: React, Redux, Angular, Laravel",
-      "Bases de datos: SQL",
-      "Control de versiones: GitHub, GitLab",
+      "Base frontend: React, TypeScript, JavaScript, HTML, CSS, Redux",
+      "Estilos e interfaz: Tailwind CSS, Bootstrap, Diseño responsive",
+      "También he trabajado con: Angular, Node.js, PHP, Laravel, SQL, AWS",
+      "Control de versiones: Git, GitHub, GitLab",
       "Herramientas: Trello, Notion",
-      "Plataformas y ERPs: Microsoft Dynamics 365 Business Central, Holded",
-      "Metodologías: TDD, Certified Scrum developer (CSD), Design Thinking",
-      "Diseño: Adobe Creative Suite, Figma",
+      "Metodologías: TDD, Certified Scrum Developer (CSD), Design thinking",
+      "Diseño y contenido digital: Adobe Creative Suite",
     ],
   },
   {
     titulo: "Competencias Profesionales",
     items: [
-      "Gestión de proyectos",
-      "Coordinación de equipos",
+      "Trabajo en equipo y colaboración con perfiles multidisciplinares",
+      "Adaptabilidad a nuevos entornos, herramientas y metodologías",
+      "Comunicación clara con personas técnicas y no técnicas",
+      "Coordinación de equipos y gestión de proyectos",
       "Organización y planificación",
       "Atención al detalle",
-      "Comunicación y trabajo en equipo",
     ],
   },
-  { titulo: "Idiomas", items: ["Inglés: B2", "Valenciano: B2"] },
-  { titulo: "Otros", items: ["Vehículo propio"] },
+  {
+    titulo: "Idiomas",
+    tipo: "idiomas",
+    items: [
+      { nombre: "Inglés", nivel: "Intermedio alto" },
+      { nombre: "Español", nivel: "Nativo" },
+      { nombre: "Valenciano", nivel: "B2" },
+    ],
+  },
+  {
+    titulo: "Información adicional",
+    tipo: "info",
+    items: ["Carnet de conducir y vehículo propio"],
+  },
 ];
 
 export const experiencia = [
   {
     empresa: "Sopra Steria",
-    puesto: "Prácticas formativas",
+    puesto: "Desarrolladora Frontend (Prácticas)",
     lugar: "Valencia",
     fechas: "Mar 2026 - may 2026",
-    tareas: ["Desarrollo front-end de aplicaciones utilizando Angular, React, JavaScript, TypeScript, Tailwind y Bootstrap. Integración con APIs y creación de tests"],
-  },
-  {
-    empresa: "Saltarinas S.L.",
-    puesto: "Gestión de Proyectos",
-    lugar: "Valencia",
-    fechas: "Feb 2022 - Nov 2024",
     tareas: [
-      "Planificación y seguimiento de proyectos.",
-      "Coordinación de equipos multidisciplinares con metodologías organizativas.",
-      "Gestión administrativa, tramitación de licitaciones, documentación técnica y justificaciones.",
+      "Desarrollo de funcionalidades frontend con React y Angular, estilos con Tailwind y Bootstrap e integración de APIs, como parte de un equipo de desarrollo.",
+      "Adaptación rápida a una nueva empresa, dos frameworks y el flujo de trabajo del equipo, colaborando a diario e incorporando feedback.",
     ],
   },
   {
-    empresa: "Estudio Fotográfico Carlos Gutiérrez, Attitude Fotografía, Arena Studio...",
+    empresa: "Saltarinas S.L.",
+    puesto: "Gestora de proyectos",
+    lugar: "Valencia",
+    fechas: "Feb 2022 - Nov 2024",
+    tareas: [
+      "Coordinación de equipos multidisciplinares, alineando objetivos, plazos y responsabilidades para entregar proyectos de principio a fin.",
+      "Interlocución entre clientes, equipos internos y proveedores, convirtiendo requisitos en tareas y documentación clara.",
+      "Gestión de planificación y seguimiento, compras y licitaciones, documentación técnica e informes de proyecto.",
+    ],
+  },
+  {
+    empresa: "Estudio Fotográfico Carlos Gutiérrez, Attitude Fotografía, Arena Studio",
     puesto: "Post-producción digital",
     lugar: "Valencia",
     fechas: "Jun 2008 - Feb 2022",
     tareas: [
-      "Producción y postproducción digital orientada a resultados.",
+      "Trabajo durante 14 años en tres estudios, adaptándome a distintos clientes, equipos, flujos de trabajo y estándares técnicos.",
       "Gestión integral de flujos digitales y coordinación del equipo de postproducción.",
-      "Adaptación de contenidos a estándares técnicos y de plataforma.",
-      "Maquetación, diseño y optimización de material digital.",
-      "Soporte operativo en procesos creativos y tecnológicos.",
+      "Diseño de maquetaciones y optimización de recursos digitales para cumplir requisitos técnicos específicos.",
     ],
   },
 ];
 
 export const educacion = [
-  { titulo: "C.F.G.S. Desarrollo Aplicaciones Web", 
+  { titulo: "C.F.G.S. Desarrollo de Aplicaciones Web", 
     centro: "CEED-CV", 
     fechas: "Sept 2021 - 2026" },
   {
@@ -113,13 +128,8 @@ export const contenido = {
       items: [
         {
           nombre: "Bressolium",
-          imagen: "",
+          imagen: bressoliumImagen,
           url: "https://github.com/Michelle-Sebi/Bressolium",
-        },
-        {
-          nombre: "Cocina para intolerantes",
-          imagen: "",
-          url: "https://github.com/barbarabur/cocina-para-intolerantes-DIW",
         },
       ],
     },
@@ -127,9 +137,9 @@ export const contenido = {
   en: {
     perfil: {
       nombre: "Bárbara González",
-      titulo: "Web Developer",
+       titulo: "Frontend Developer (React · TypeScript)",
       sobreMi:
-        "Photographer turned web developer. I am passionate about connecting the technical side with visual design. I come from dynamic and creative environments where I have worked with digital workflows, project management, conceptual design and direct client communication. I enjoy finding practical solutions and would like to join a team where I can contribute this combination of technical skill and aesthetic judgement.",
+         "Frontend Developer focused on React and TypeScript, with a background in photography, digital production and project management. Over 15 years working in teams of designers, post-producers, developers and clients have taught me to communicate clearly, share responsibility and adapt quickly to new tools, processes and environments, from creative studios to software teams. I care about clean, accessible and visually polished interfaces, and I am looking for a team where I can keep growing while contributing my technical skills, my eye for design and my collaborative way of working.",
       contacto: {
         telefono: "676 338 354",
         email: "gonzalezperez.barbara@gmail.com",
@@ -141,65 +151,78 @@ export const contenido = {
       {
         titulo: "Technical Skills",
         items: [
-          "Languages and technologies: JavaScript, TypeScript, Node.js, PHP, AWS, HTML, CSS",
-          "Frameworks: React, Redux, Angular, Laravel",
-          "Databases: SQL",
-          "Version control: GitHub, GitLab",
+          "Frontend core: React, TypeScript, JavaScript, HTML, CSS, Redux",
+          "Styling & UI: Tailwind CSS, Bootstrap, Responsive design",
+          "Also worked with: Angular, Node.js, PHP, Laravel, SQL, AWS",
+          "Version control: Git, GitHub, GitLab",
           "Tools: Trello, Notion",
-          "Platforms and ERPs: Microsoft Dynamics 365 Business Central, Holded",
-          "Methodologies: TDD, Certified Scrum Developer (CSD), Design Thinking",
-          "Design: Adobe Creative Suite, Figma",
+          "Methodologies: TDD, Certified Scrum Developer (CSD), Design thinking",
+          "Design & digital content: Adobe Creative Suite",
         ],
       },
       {
-        titulo: "Professional Skills",
+        titulo: "Soft skills",
         items: [
-          "Project management",
-          "Team coordination",
-          "Organisation and planning",
+          "Teamwork and collaboration with multidisciplinary profiles",
+          "Adaptability to new environments, tools and methodologies",
+          "Clear communication with technical and non-technical people",
+          "Team coordination and project management",
+          "Organization and planning",
           "Attention to detail",
-          "Communication and teamwork",
         ],
       },
-      { titulo: "Languages", items: ["English: B2", "Valencian: B2"] },
-      { titulo: "Other", items: ["Own vehicle"] },
+      {
+        titulo: "Languages",
+        tipo: "idiomas",
+        items: [
+          { nombre: "English", nivel: "Upper-Intermediate" },
+          { nombre: "Spanish", nivel: "Native" },
+          { nombre: "Valencian", nivel: "B2" },
+        ],
+      },
+      {
+        titulo: "Additional information",
+        tipo: "info",
+        items: ["Full driving license and own vehicle"],
+      },
     ],
     experiencia: [
       {
         empresa: "Sopra Steria",
-        puesto: "Internship",
+        puesto: "Frontend Developer (Internship)",
         lugar: "Valencia",
         fechas: "Mar 2026 - May 2026",
-        tareas: ["Front-end application development using Angular, React, JavaScript, TypeScript, Tailwind and Bootstrap.  API integration and coverage tests"],
+         tareas: [
+           "Worked as part of a development team building front-end features with React and Angular, styled with Tailwind and Bootstrap, and integrating APIs.",
+           "Adapted quickly to a new company, two frameworks and the team's workflow, collaborating daily with colleagues and incorporating feedback.",
+         ],
       },
       {
         empresa: "Saltarinas S.L.",
-        puesto: "Project Management",
+        puesto: "Project Manager",
         lugar: "Valencia",
         fechas: "Feb 2022 - Nov 2024",
         tareas: [
-          "Project planning and monitoring.",
-          "Coordination of multidisciplinary teams using organisational methodologies.",
-          "Administrative management, tender procedures, technical documentation and reporting.",
+           "Coordinated multidisciplinary teams, aligning goals, deadlines and responsibilities to deliver projects end to end.",
+           "Acted as the link between clients, internal teams and suppliers, translating requirements into clear tasks and documentation.",
+           "Managed planning and tracking, procurement and bidding processes, technical documentation and project reporting.",
         ],
       },
       {
-        empresa: "Estudio Fotográfico Carlos Gutiérrez, Attitude Fotografía, Arena Studio...",
+        empresa: "Estudio Fotográfico Carlos Gutiérrez, Attitude Fotografía, Arena Studio",
         puesto: "Digital post-production",
         lugar: "Valencia",
         fechas: "Jun 2008 - Feb 2022",
-        tareas: [
-          "Digital production and post-production focused on results.",
-          "Digital workflow management and coordination of the post-production team.",
-          "Content adaptation to technical and platform standards.",
-          "Layout, design and optimisation of digital material.",
-          "Operational support for creative and technological processes.",
-        ],
+         tareas: [
+           "Worked for 14 years across three studios, adapting to different clients, teams, workflows and technical standards.",
+           "Managed digital workflows end to end and coordinated the post-production team.",
+           "Designed layouts and optimized digital assets, delivering content that met specific technical requirements.",
+         ],
       },
     ],
     educacion: [
       {
-        titulo: "Higher Technical Certificate in Web Application Development",
+        titulo: "Higher Technician in Web Application Development (CFGS Desarrollo de Aplicaciones Web)",
         centro: "CEED-CV",
         fechas: "Sep 2021 - 2026",
       },
@@ -209,7 +232,7 @@ export const contenido = {
         fechas: "Sep 2001 - Jun 2006",
       },
       {
-        titulo: "Higher Technical Certificate in Image",
+        titulo: "HND in Photography and Audiovisual Imaging (CFGS Imagen)",
         centro: "Colegio Juan Comenius",
         fechas: "Sep 1999 - Jun 2001",
       },
@@ -234,14 +257,10 @@ export const contenido = {
       items: [
         {
           nombre: "Bressolium",
-          imagen: "",
+          imagen: bressoliumImagen,
           url: "https://github.com/Michelle-Sebi/Bressolium",
         },
-        {
-          nombre: "Cooking for intolerances",
-          imagen: "",
-          url: "https://github.com/barbarabur/cocina-para-intolerantes-DIW",
-        },
+       
       ],
     },
   },

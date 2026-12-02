@@ -10,7 +10,7 @@ import Educacion from "./components/Educacion";
 import Proyectos from "./components/Proyectos";
 
 export default function App() {
-  const [idioma, setIdioma] = useState("es");
+  const [idioma, setIdioma] = useState("en");
   const datos = contenido[idioma];
 
   return (
@@ -25,11 +25,15 @@ export default function App() {
         />
       </div>
       <SobreMi perfil={datos.perfil} titulo={datos.titulos.sobreMi} />
-      <main className="principal principal--vertical">
-        <Aptitudes aptitudes={datos.aptitudes} titulo={datos.titulos.aptitudes} />
-        <Educacion educacion={datos.educacion} titulo={datos.titulos.educacion} />
-        <Experiencia experiencia={datos.experiencia} titulo={datos.titulos.experiencia} />
-        <Proyectos proyectos={datos.proyectos} titulo={datos.titulos.proyectos} />
+      <main className="principal principal--cv">
+        <aside className="barra-lateral">
+          <Aptitudes aptitudes={datos.aptitudes} titulo={datos.titulos.aptitudes} />
+        </aside>
+        <div className="contenido-cv">
+          <Educacion educacion={datos.educacion} titulo={datos.titulos.educacion} />
+          <Experiencia experiencia={datos.experiencia} titulo={datos.titulos.experiencia} />
+          <Proyectos proyectos={datos.proyectos} titulo={datos.titulos.proyectos} />
+        </div>
       </main>
     </div>
   );

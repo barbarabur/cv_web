@@ -1,18 +1,18 @@
 function Educacion({ educacion, titulo }) {
   return (
-    <section id="educacion">
+    <section id="educacion" className="educacion">
       <h2 className="seccion">{titulo}</h2>
-      {educacion.map((e) => (
-        <article key={e.titulo} className="entrada entrada--corta">
-          <div className="entrada__cabecera">
-            <h3>{e.titulo}</h3>
-            <p className="fechas">{e.fechas}</p>
-          </div>
-          <ul className="pequena">
-            <li className="centro">{e.centro}</li>
-          </ul>
-        </article>
-      ))}
+      <div className="edu-list">
+        {educacion.map((item) => (
+          <article className="edu-item" key={item.titulo}>
+            <div>
+              <h3 className="edu-degree">{item.titulo}</h3>
+              <p className="edu-school">{item.centro}</p>
+            </div>
+            <span className="edu-years">{item.fechas}</span>
+          </article>
+        ))}
+      </div>
     </section>
   );
 }

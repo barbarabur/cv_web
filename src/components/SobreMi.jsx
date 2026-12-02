@@ -11,10 +11,10 @@ function SobreMi({ perfil, titulo }) {
     <section id="perfil" className="sobre-mi">
       <div>
         <h2 className="seccion">{titulo}</h2>
-        <p>{perfil.sobreMi}</p>
+        <p className="about-text">{perfil.sobreMi}</p>
       </div>
 
-      <ul className="contacto">
+      <ul className="contact-card contacto" aria-label="Datos de contacto">
         <li>
           <Icono>
             <path d="M7 3h10a2 2 0 0 1 2 2v14a2 2 0 0 1-2 2H7a2 2 0 0 1-2-2V5a2 2 0 0 1 2-2Z" fill="none" stroke="currentColor" strokeWidth="1.8" />
